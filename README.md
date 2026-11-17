@@ -44,4 +44,5 @@ The six building blocks of python (other prog. languages) are applied for script
 
 ## Month 3: geospatial python and automation
 
--Week 10: GeoPandas. Loaded, checked, joined and mapped my wards layer in code.
+-Week 10: GeoPandas. Loaded, checked, joined and mapped the wards layer and my project layers in code 
+-Week 11: CRS and spatial operations, larers reprojected to EPSG:32638 and measured area in sq. km and buffer 2000m from water source points
