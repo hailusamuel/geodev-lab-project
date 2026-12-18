@@ -1,6 +1,6 @@
 import geopandas as gpd
-print(gpd.list_layers("data/processed/wards.gpkg"))
-wards = gpd.read_file("data/processed/wards.gpkg", layer="wards")
+print(gpd.list_layers("data/raw/wards.gpkg"))
+wards = gpd.read_file("data/raw/wards.gpkg", layer="wards")
 
 print(wards.head())
 print("Rows and columns:", wards.shape)
