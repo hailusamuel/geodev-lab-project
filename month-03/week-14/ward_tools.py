@@ -27,6 +27,21 @@ def load_points_from_csv(path, lon_col="longitude", lat_col="latitude"):
         crs="EPSG:4326"
     )
 
+
+def load_points_from_my_csv(path, lon_col="X", lat_col="Y"):
+    """Turn a CSV with coordinate columns in to a point layer in EPSG:4326."""
+    table= pd.read_csv(path)
+    missing = {lon_col, lat_col} - set(table.columns)
+    if missing:
+        raise ValueError(f"{path} is missing columns: {sorted(missing)}")
+    return gpd.GeoDataFrame(
+        table,
+        geometry=gpd.points_from_xy(table[lon_col], table[lat_col]),
+        crs="EPSG:32638"
+    )
+
+
+
 def prepare(layer, crs):
     """Reproject a layer and repair any invalid geometry."""
     layer = layer.to_crs(crs)
@@ -69,6 +84,21 @@ def zonal_mean(polygons, raster_path, out_col, decimals=2):
             means.append(float(cells.mean()) if cells.count() > 0 else np.nan)
     polygons[out_col] = np.round(means, decimals)
     return polygons
+
+def zonal_sum(polygons, raster_path, out_col, decimals=2):
+    """Add the mean raster value inside each polygon, ignoring nodata."""
+    with rasterio.open(raster_path) as src:
+        shapes = polygons.to_crs(src.crs).geometry
+        sum = []
+        for geom in shapes:
+            cells, _ = mask(src, [geom], crop=True, filled = False)
+            sum.append(float(cells.mean()) if cells.count() > 0 else np.nan)
+    polygons[out_col] = np.round(sum, decimals)
+    return polygons
+
+
+
+
 
 def clean_name(name):
     """Make a place name comparable: no outer spaces, capitals, no hyphens."""

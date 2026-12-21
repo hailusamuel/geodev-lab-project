@@ -1,11 +1,11 @@
-2026-12-18 11:51:02,037  INFO  Loaded 12 wards, 41 facilities, 12 population rows
-2026-12-18 11:51:02,041  INFO  Reprojected everything to EPSG:32631
-2026-12-18 11:51:02,123  WARNING  CPLE_AppDefined in PROJ: proj_create_from_database: C:\OSGeo4W\share\proj\proj.db contains DATABASE.LAYOUT.VERSION.MINOR = 5 whereas a number >= 6 is expected. It comes from another PROJ installation.
-2026-12-18 11:51:02,123  WARNING  CPLE_AppDefined in The definition of projected CRS EPSG:32631 got from GeoTIFF keys is not the same as the one from the EPSG registry, which may cause issues during reprojection operations. Set GTIFF_SRS_SOURCE configuration option to EPSG to use official parameters (overriding the ones from GeoTIFF keys), or to GEOKEYS to use custom values from GeoTIFF keys and drop the EPSG code.
-2026-12-18 11:51:02,124  WARNING  CPLE_AppDefined in PROJ: proj_create_from_name: C:\OSGeo4W\share\proj\proj.db contains DATABASE.LAYOUT.VERSION.MINOR = 5 whereas a number >= 6 is expected. It comes from another PROJ installation.
-2026-12-18 11:51:02,203  WARNING  CPLE_AppDefined in PROJ: proj_create_from_name: C:\OSGeo4W\share\proj\proj.db contains DATABASE.LAYOUT.VERSION.MINOR = 5 whereas a number >= 6 is expected. It comes from another PROJ installation.
-2026-12-18 11:51:02,227  INFO  Analysis complete
-2026-12-18 11:51:02,227  INFO  Check passed: all 41 facilities counted once
-2026-12-18 11:51:02,228  INFO  Check passed: every percentage is between 0 and 100
-2026-12-18 11:51:02,429  INFO  Wrote outputs to month-03\week-14\output
-2026-12-18 11:51:02,430  INFO  Pipeline finished in 0.5 seconds
+2026-12-21 12:26:02,515  INFO  Loaded 12 wards, 41 facilities, 12 population rows
+2026-12-21 12:26:02,518  INFO  Reprojected everything to EPSG:32631
+2026-12-21 12:26:02,578  WARNING  CPLE_AppDefined in PROJ: proj_create_from_database: C:\OSGeo4W\share\proj\proj.db contains DATABASE.LAYOUT.VERSION.MINOR = 5 whereas a number >= 6 is expected. It comes from another PROJ installation.
+2026-12-21 12:26:02,579  WARNING  CPLE_AppDefined in The definition of projected CRS EPSG:32631 got from GeoTIFF keys is not the same as the one from the EPSG registry, which may cause issues during reprojection operations. Set GTIFF_SRS_SOURCE configuration option to EPSG to use official parameters (overriding the ones from GeoTIFF keys), or to GEOKEYS to use custom values from GeoTIFF keys and drop the EPSG code.
+2026-12-21 12:26:02,579  WARNING  CPLE_AppDefined in PROJ: proj_create_from_name: C:\OSGeo4W\share\proj\proj.db contains DATABASE.LAYOUT.VERSION.MINOR = 5 whereas a number >= 6 is expected. It comes from another PROJ installation.
+2026-12-21 12:26:02,647  WARNING  CPLE_AppDefined in PROJ: proj_create_from_name: C:\OSGeo4W\share\proj\proj.db contains DATABASE.LAYOUT.VERSION.MINOR = 5 whereas a number >= 6 is expected. It comes from another PROJ installation.
+2026-12-21 12:26:02,670  INFO  Analysis complete
+2026-12-21 12:26:02,671  INFO  Check passed: all 41 facilities counted once
+2026-12-21 12:26:02,672  INFO  Check passed: every percentage is between 0 and 100
+2026-12-21 12:26:02,892  INFO  Wrote outputs to month-03\week-14\output
+2026-12-21 12:26:02,892  INFO  Pipeline finished in 0.4 seconds

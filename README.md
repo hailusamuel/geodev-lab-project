@@ -48,3 +48,4 @@ The six building blocks of python (other prog. languages) are applied for script
 -Week 11: CRS and spatial operations, larers reprojected to EPSG:32638 and measured area in sq. km and buffer 2000m from water source points
 -Week 12: Rasters with rasterio - raster properties (resolution, CRS, bands, width & hight), raster stats, zonal statistics, raster calculation.
 - Week 13: Batch processing and automation for files in a folder.
+- Week 14: Build week, my analysis pipeline using functions from tools.py file.
